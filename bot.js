@@ -273,7 +273,7 @@ client.on('interactionCreate', async interaction => {
         const key = userData.long_key;
 
         // ← THAY LINK NÀY BẰNG LINK LOADER CỦA BẠN
-        const loaderUrl = 'https://pastebin.com/raw/YOUR_LOADER_LINK';
+        const loaderUrl = 'url script lấy ở script premium';
         
         const fullScript = `_G.DiscordID = "${discordId}"\n_G.Key = "${key}"\nloadstring(game:HttpGet("${loaderUrl}"))()`;
 
